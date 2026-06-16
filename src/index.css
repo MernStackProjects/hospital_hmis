@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-morning: #3b82f6;
+  --color-evening: #f97316;
+  --color-night: #a855f7;
+  --color-absent: #ef4444;
+  --color-leave: #eab308;
+  --color-rest: #6b7280;
+}
+
+body {
+  font-family: 'Vazirmatn', 'Tahoma', system-ui, sans-serif;
+  direction: rtl;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900 dark:bg-gray-950 dark:text-gray-100;
+  }
+}

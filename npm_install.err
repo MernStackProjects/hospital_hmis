@@ -1,0 +1,21 @@
+npm verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+npm info using npm@10.9.2
+npm info using node@v22.15.0
+npm verbose title npm install
+npm verbose argv "install" "--loglevel" "verbose"
+npm verbose logfile logs-max:10 dir:C:\Users\K.C.M\AppData\Local\npm-cache\_logs\2026-06-09T17_55_32_856Z-
+npm verbose logfile C:\Users\K.C.M\AppData\Local\npm-cache\_logs\2026-06-09T17_55_32_856Z-debug-0.log
+npm http fetch GET https://registry.npmjs.org/react attempt 1 failed with ETIMEDOUT
+npm http fetch GET https://registry.npmjs.org/react attempt 2 failed with ETIMEDOUT
+npm http fetch GET https://registry.npmjs.org/react attempt 3 failed with ETIMEDOUT
+npm http fetch GET 200 https://registry.npmjs.org/react 80000ms (cache stale)
+npm http fetch GET https://registry.npmjs.org/react-dom attempt 1 failed with ETIMEDOUT
+npm http fetch GET https://registry.npmjs.org/react-dom attempt 2 failed with ETIMEDOUT
+npm http fetch GET https://registry.npmjs.org/react-dom attempt 3 failed with ETIMEDOUT
+npm http fetch GET 200 https://registry.npmjs.org/react-dom 79513ms (cache stale)
+npm http fetch GET https://registry.npmjs.org/@eslint%2fjs attempt 1 failed with ETIMEDOUT
+npm http fetch GET https://registry.npmjs.org/@eslint%2fjs attempt 2 failed with ETIMEDOUT
+npm http fetch GET https://registry.npmjs.org/@eslint%2fjs attempt 3 failed with ETIMEDOUT
+npm http fetch GET 200 https://registry.npmjs.org/@eslint%2fjs 79462ms (cache stale)
+npm http fetch GET https://registry.npmjs.org/eslint attempt 1 failed with ETIMEDOUT
+npm http fetch GET https://registry.npmjs.org/eslint attempt 2 failed with ETIMEDOUT
